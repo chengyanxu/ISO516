@@ -1931,19 +1931,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\y\\.nuget\\packages\\": {}
+    "C:\\Users\\36229\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Project\\ISO11820\\ISO11820\\ISO11820.csproj",
+      "projectUniqueName": "C:\\Users\\36229\\Desktop\\xuxu1\\ISO516-1\\ISO11820\\ISO11820.csproj",
       "projectName": "ISO11820",
-      "projectPath": "D:\\Project\\ISO11820\\ISO11820\\ISO11820.csproj",
-      "packagesPath": "C:\\Users\\y\\.nuget\\packages\\",
-      "outputPath": "D:\\Project\\ISO11820\\ISO11820\\obj\\",
+      "projectPath": "C:\\Users\\36229\\Desktop\\xuxu1\\ISO516-1\\ISO11820\\ISO11820.csproj",
+      "packagesPath": "C:\\Users\\36229\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\36229\\Desktop\\xuxu1\\ISO516-1\\ISO11820\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\y\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\36229\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0-windows"

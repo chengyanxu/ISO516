@@ -33,6 +33,7 @@ public sealed class AppContext
 
         TestMaster = new TestMaster(Settings);
         DaqWorker = new DaqWorker(Settings, TestMaster);
+        //测试11
         ExportService = new ExportService(Settings, Db);
 
         Directory.CreateDirectory(Settings.FileStorage.BaseDirectory);
@@ -40,3 +41,4 @@ public sealed class AppContext
         Directory.CreateDirectory(Settings.Report.OutputDirectory);
     }
 }
+
